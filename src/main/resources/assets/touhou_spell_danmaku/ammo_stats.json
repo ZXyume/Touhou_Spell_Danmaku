@@ -1,0 +1,27 @@
+{
+  "laser_mana_cost": 40.0,
+  "cooldowns": {
+    "AA": 20,
+    "AB": 40,
+    "BA": 80,
+    "BB": 80
+  },
+  "extra_main": {
+    "AB": [20]
+  },
+  "extra_option": {
+    "BA": [20, 40, 60],
+    "BB": [40]
+  },
+  "speed_mod": {
+    "CIRCLE": 1.0,
+    "BALL": 1.0,
+    "MENTOS": 1.0,
+    "BUBBLE": 1.0,
+    "BUTTERFLY": 0.3,
+    "SPARK": 2.0,
+    "STAR": 1.5,
+    "LASER": 1.0,
+    "PENCIL": 1.0
+  }
+}
